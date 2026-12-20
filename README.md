@@ -11,6 +11,13 @@ MVP da disciplina de Análise de Dados e Boas Práticas (pós-graduação PUC-Ri
 
 Cada linha da base preparada é uma visita agendada, a unidade de agendamento do JWST. O objetivo é descritivo; a base também fica pronta para uma regressão futura da duração da visita. Nenhum modelo é treinado.
 
+## Resultados
+
+- **H1 não se sustenta.** Nos quatro anos completos (de julho a junho, de 2022-23 a 2025-26), a fatia dos exoplanetas nas horas de ciência agendadas fica entre 12,3% e 15,5%, sem tendência de alta. O maior valor é o do primeiro ano.
+- **H2 se sustenta.** A visita típica de exoplaneta dura 3,87 h (mediana), contra 0,83 h de uma visita de imageamento de galáxia, cerca de 4,7 vezes mais. A comparação é descritiva, sem teste estatístico.
+
+As horas são as da agenda, e não as efetivamente executadas, e a marcação de exoplaneta depende das palavras-chave de cada proposta. Os detalhes e as demais limitações estão na seção 6 do notebook.
+
 ## Dados
 
 | | |
